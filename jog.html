@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JogBakery — Mikate, Maandazi na Bites Safi Kila Siku</title>
+<meta name="description" content="JogBakery — mikate, maandazi na bites za moto moto zilizookwa kwa upendo. Agiza kwa WhatsApp au piga simu leo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" >
+</head>
+<body>
+
+<header id="siteHeader">
+  <div class="wrap">
+    <nav>
+      <a href="#top" class="logo">Jog<span>Bakery</span></a>
+      <ul class="nav-links">
+        <li><a href="#kuhusu">Kuhusu Sisi</a></li>
+        <li><a href="#menyu">Menyu</a></li>
+        <li><a href="#wasiliana">Wasiliana Nasi</a></li>
+      </ul>
+      <div class="nav-cta" style="display:flex; gap:14px; align-items:center;">
+        <a href="#wasiliana" class="btn btn-outline">Wasiliana Nasi</a>
+        <a href="https://wa.me/255614859606" target="_blank" class="btn btn-gold">Agiza Sasa</a>
+        <button class="nav-toggle" aria-label="menu"><span></span><span></span><span></span></button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-copy reveal">
+      <span class="eyebrow">Mikate • Maandazi • Bites — Tangu Asubuhi</span>
+      <h1>Harufu yake <em>peke yake</em> inatosha.</h1>
+      <p class="lead">JogBakery inaoka mikate, maandazi na bites za moto moto kwa mikono, kila siku asubuhi. Ladha ya nyumbani, ubora wa premium — tayari kwa mlango wako.</p>
+      <div class="hero-ctas">
+        <a href="https://wa.me/255614859606" target="_blank" class="btn btn-gold">Agiza kwa WhatsApp</a>
+        <a href="tel:+255765419530" class="btn btn-outline">Piga Simu Sasa</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>100%</strong><span>Zinaokwa Kila Siku</span></div>
+        <div><strong>15+</strong><span>Aina za Bites</span></div>
+        <div><strong>0</strong><span>Vihifadhi Bandia</span></div>
+      </div>
+    </div>
+    <div class="hero-art reveal">
+      <div class="stamp"><div class="stamp-text">TANGU · ASUBUHI · SAFI</div></div>
+      <div class="steam s1"></div>
+      <div class="steam s2"></div>
+      <div class="steam s3"></div>
+      <div class="loaf"></div>
+    </div>
+  </div>
+  <div class="scroll-cue"><span>TELEZA CHINI</span><div class="line"></div></div>
+</section>
+
+<section class="about" id="kuhusu">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Kuhusu Sisi</span>
+      <h2>Kila kipande kinaokwa kwa moyo.</h2>
+      <p>JogBakery ilianzishwa kwa lengo moja tu — kuleta ladha ya kweli ya mikate na maandazi ya nyumbani kwenye meza yako, bila kupunguza ubora hata siku moja.</p>
+    </div>
+    <div class="about-grid reveal-stagger">
+      <div class="about-card stagger-item">
+        <div class="about-icon">🌾</div>
+        <h3>Viungo Bora</h3>
+        <p>Tunatumia unga, siagi na viungo vya hali ya juu pekee — hakuna njia za mkato katika ubora wetu.</p>
+      </div>
+      <div class="about-card stagger-item">
+        <div class="about-icon">🔥</div>
+        <h3>Za Moto Moto Kila Siku</h3>
+        <p>Kila mkate, andazi na bite huokwa asubuhi ile ile — unapokula, unakula ubichi wa siku hiyo.</p>
+      </div>
+      <div class="about-card stagger-item">
+        <div class="about-icon">🤍</div>
+        <h3>Mapishi ya Kifamilia</h3>
+        <p>Mbinu na mapishi yaliyorithishwa kwa vizazi — ndiyo maana ladha ya JogBakery haifanani na nyingine.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="menyu">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Menyu Yetu</span>
+      <h2>Chagua Unachotamani</h2>
+      <p>Kutoka mikate laini hadi maandazi matamu na bites za kuvutia — kila kitu kinapatikana kwa oda, kimoja kimoja au kwa jumla.</p>
+    </div>
+
+    <div class="menu-tabs">
+      <button class="tab-btn active" data-filter="all">Vyote</button>
+      <button class="tab-btn" data-filter="mikate">Mikate</button>
+      <button class="tab-btn" data-filter="maandazi">Maandazi</button>
+      <button class="tab-btn" data-filter="bites">Bites</button>
+    </div>
+
+    <div class="menu-grid reveal-stagger" id="menuGrid">
+
+      <!-- MIKATE -->
+      <div class="item-card stagger-item" data-cat="mikate">
+        <div class="item-media"><span class="item-emoji">🍞</span></div>
+        <div class="item-body">
+          <h4>Mkate wa Ufuta</h4>
+          <p>Mkate laini wa ndani na ukoko wa ufuta wenye harufu nzuri juu.</p>
+          <div class="item-foot">
+            <span class="price-tag">Bei: Wasiliana Nasi</span>
+            <a class="order-link" href="https://wa.me/255614859606" target="_blank">Agiza →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-card stagger-item" data-cat="mikate">
+        <div class="item-media"><span class="item-emoji">🥐</span></div>
+        <div class="item-body">
+          <h4>Mkate wa Nazi</h4>
+          <p>Mkate wenye ladha ya nazi asilia — tamu kidogo na wa kuvutia.</p>
+          <div class="item-foot">
+            <span class="price-tag">Bei: Wasiliana Nasi</span>
+            <a class="order-link" href="https://wa.me/255614859606" target="_blank">Agiza →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-card stagger-item" data-cat="mikate">
+        <div class="item-media"><span class="item-emoji">🍞</span></div>
+        <div class="item-body">
+          <h4>Mkate wa Sinia</h4>
+          <p>Mkate mpana wa sinia, laini sana ndani, mzuri kwa familia nzima.</p>
+          <div class="item-foot">
+            <span class="price-tag">Bei: Wasiliana Nasi</span>
+            <a class="order-link" href="https://wa.me/255614859606" target="_blank">Agiza →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-card stagger-item" data-cat="mikate">
+        <div class="item-media"><span class="item-emoji">🥖</span></div>
+        <div class="item-body">
+          <h4>Slice Bread Maalum</h4>
+          <p>Mkate uliokatwa vipande tayari, mzuri kwa breakfast ya asubuhi.</p>
+          <div class="item-foot">
+            <span class="price-tag">Bei: Wasiliana Nasi</span>
+            <a class="order-link" href="https://wa.me/255614859606" target="_blank">Agiza →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- MAANDAZI -->
+      <div class="item-card stagger-item" data-cat="maandazi">
+        <div class="item-media"><span class="item-emoji">🍩</span></div>
+        <div class="item-body">
+          <h4>Maandazi ya Kawaida</h4>
+          <p>Maandazi laini ya kawaida, tamu kiasi — kifungua kinywa bora.</p>
+          <div class="item-foot">
+            <span class="price-tag">Bei: Wasiliana Nasi</span>
+            <a class="order-link" href="https://wa.me/255614859606" target="_blank">Agiza →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-card stagger-item" data-cat="maandazi">
+        <div class="item-media"><span class="item-emoji">🍩</span></div>
+        <div class="item-body">
+          <h4>Maandazi ya Nazi</h4>
+          <p>Yakichanganywa na tui la nazi kwa ladha ya kipekee na laini zaidi.</p>
+          <div class="item-foot">
+            <span class="price-tag">Bei: Wasiliana Nasi</span>
+            <a class="order-link" href="https://wa.me/255614859606" target="_blank">Agiza →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-card stagger-item" data-cat="maandazi">
+        <div class="item-media"><span class="item-emoji">🍩</span></div>
+        <div class="item-body">
+          <h4>Kabambe Maandazi</h4>
+          <p>Andazi kubwa la kishibishi, zuri kwa wenye njaa ya kweli.</p>
+          <div class="item-foot">
+            <span class="price-tag">Bei: Wasiliana Nasi</span>
+            <a class="order-link" href="https://wa.me/255614859606" target="_blank">Agiza →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-card stagger-item" data-cat="maandazi">
+        <div class="item-media"><span class="item-emoji">🍯</span></div>
+        <div class="item-body">
+          <h4>Maandazi Matamu ya Sukari</h4>
+          <p>Yamepakwa sukari laini juu — kwa wale wanaopenda utamu wa ziada.</p>
+          <div class="item-foot">
+            <span class="price-tag">Bei: Wasiliana Nasi</span>
+            <a class="order-link" href="https://wa.me/255614859606" target="_blank">Agiza →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- BITES -->
+      <div class="item-card stagger-item" data-cat="bites">
+        <div class="item-media"><span class="item-emoji">🥟</span></div>
+        <div class="item-body">
+          <h4>Sambusa za Nyama</h4>
+          <p>Sambusa za crispy nje, zenye nyama ya kusaga ya viungo ndani.</p>
+          <div class="item-foot">
+            <span class="price-tag">Bei: Wasiliana Nasi</span>
+            <a class="order-link" href="https://wa.me/255614859606" target="_blank">Agiza →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-card stagger-item" data-cat="bites">
+        <div class="item-media"><span class="item-emoji">🍢</span></div>
+        <div class="item-body">
+          <h4>Kababu</h4>
+          <p>Kababu za nyama zenye viungo maalum, crispy nje na juicy ndani.</p>
+          <div class="item-foot">
+            <span class="price-tag">Bei: Wasiliana Nasi</span>
+            <a class="order-link" href="https://wa.me/255614859606" target="_blank">Agiza →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-card stagger-item" data-cat="bites">
+        <div class="item-media"><span class="item-emoji">🧅</span></div>
+        <div class="item-body">
+          <h4>Bhajia</h4>
+          <p>Viazi vilivyokaangwa kwa mchanganyiko wa unga wa dengu na viungo.</p>
+          <div class="item-foot">
+            <span class="price-tag">Bei: Wasiliana Nasi</span>
+            <a class="order-link" href="https://wa.me/255614859606" target="_blank">Agiza →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-card stagger-item" data-cat="bites">
+        <div class="item-media"><span class="item-emoji">🍥</span></div>
+        <div class="item-body">
+          <h4>Vitumbua</h4>
+          <p>Keki ndogo za mchele na nazi, laini ndani na ukoko mwepesi nje.</p>
+          <div class="item-foot">
+            <span class="price-tag">Bei: Wasiliana Nasi</span>
+            <a class="order-link" href="https://wa.me/255614859606" target="_blank">Agiza →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-card stagger-item" data-cat="bites">
+        <div class="item-media"><span class="item-emoji">🫓</span></div>
+        <div class="item-body">
+          <h4>Chapati Laini</h4>
+          <p>Chapati za tabaka, laini na zenye ladha ya siagi ya asili.</p>
+          <div class="item-foot">
+            <span class="price-tag">Bei: Wasiliana Nasi</span>
+            <a class="order-link" href="https://wa.me/255614859606" target="_blank">Agiza →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-card stagger-item" data-cat="bites">
+        <div class="item-media"><span class="item-emoji">🧁</span></div>
+        <div class="item-body">
+          <h4>Half Cake Tamu</h4>
+          <p>Kipande cha keki laini na tamu — mzuri kwa chai ya jioni.</p>
+          <div class="item-foot">
+            <span class="price-tag">Bei: Wasiliana Nasi</span>
+            <a class="order-link" href="https://wa.me/255614859606" target="_blank">Agiza →</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="strip reveal">
+  <div class="wrap">
+    <h3>Agiza leo, ionje moto moto kesho asubuhi.</h3>
+    <p>Tunapeleka maeneo mengi ya jijini — wasiliana nasi kujua kama tunafika mahali ulipo.</p>
+  </div>
+</div>
+
+<section class="contact" id="wasiliana">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Wasiliana Nasi</span>
+      <h2>Tuko Tayari Kukuhudumia</h2>
+      <p>Chagua njia rahisi kwako kuwasiliana nasi — WhatsApp, simu ya kawaida au barua pepe.</p>
+    </div>
+    <div class="contact-grid reveal-stagger">
+      <a href="https://wa.me/255614859606" target="_blank" class="contact-card stagger-item">
+        <div class="contact-icon">
+          <svg viewBox="0 0 32 32" width="24" height="24" fill="#25D366"><path d="M16.02 3C9.4 3 4 8.4 4 15.02c0 2.65.87 5.1 2.35 7.08L5 29l7.1-1.86a11.9 11.9 0 0 0 3.92.66h.01c6.62 0 12.02-5.4 12.02-12.02C28.05 8.4 22.65 3 16.02 3zm0 21.8h-.01c-1.37 0-2.72-.37-3.9-1.06l-.28-.16-4.21 1.1 1.13-4.1-.18-.3a9.7 9.7 0 0 1-1.5-5.26c0-5.4 4.4-9.8 9.83-9.8 2.63 0 5.1 1.02 6.96 2.88a9.75 9.75 0 0 1 2.88 6.94c0 5.4-4.4 9.76-9.72 9.76zm5.35-7.33c-.29-.15-1.73-.86-2-.95-.27-.1-.46-.15-.66.14-.2.3-.76.95-.93 1.14-.17.2-.34.22-.63.08-.29-.15-1.24-.46-2.35-1.46-.87-.78-1.46-1.74-1.63-2.03-.17-.3-.02-.46.13-.6.13-.13.29-.34.44-.5.15-.17.2-.3.29-.5.1-.2.05-.37-.02-.52-.08-.15-.66-1.6-.9-2.2-.24-.57-.48-.5-.66-.5h-.56c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.87 1.21 3.07.15.2 2.09 3.2 5.06 4.48.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.08 1.73-.7 1.98-1.38.24-.68.24-1.26.17-1.38-.07-.13-.26-.2-.55-.35z"/></svg>
+        </div>
+        <h4>WhatsApp</h4>
+        <p>0614 859 606</p>
+        <span>Bofya kutuma ujumbe moja kwa moja</span>
+      </a>
+
+      <a href="tel:+255765419530" class="contact-card stagger-item">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#E3A23C" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </div>
+        <h4>Piga Simu</h4>
+        <p>0765 419 530</p>
+        <span>Kwa oda za haraka au maswali</span>
+      </a>
+
+      <a href="mailto:jogbakery@gmail.com" class="contact-card stagger-item">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#E3A23C" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
+        </div>
+        <h4>Barua Pepe</h4>
+        <p style="font-size:15px;">jogbakery@gmail.com</p>
+        <span>Kwa oda kubwa au ushirikiano</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap" style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px;">
+    <a href="#top" class="logo">Jog<span>Bakery</span></a>
+    <p>© <span id="year"></span> JogBakery. Haki zote zimehifadhiwa.</p>
+  </div>
+</footer>
+
+<a href="https://wa.me/255614859606" target="_blank" class="float-wa" aria-label="WhatsApp">
+  <svg viewBox="0 0 32 32" fill="#fff"><path d="M16.02 3C9.4 3 4 8.4 4 15.02c0 2.65.87 5.1 2.35 7.08L5 29l7.1-1.86a11.9 11.9 0 0 0 3.92.66h.01c6.62 0 12.02-5.4 12.02-12.02C28.05 8.4 22.65 3 16.02 3zm0 21.8h-.01c-1.37 0-2.72-.37-3.9-1.06l-.28-.16-4.21 1.1 1.13-4.1-.18-.3a9.7 9.7 0 0 1-1.5-5.26c0-5.4 4.4-9.8 9.83-9.8 2.63 0 5.1 1.02 6.96 2.88a9.75 9.75 0 0 1 2.88 6.94c0 5.4-4.4 9.76-9.72 9.76zm5.35-7.33c-.29-.15-1.73-.86-2-.95-.27-.1-.46-.15-.66.14-.2.3-.76.95-.93 1.14-.17.2-.34.22-.63.08-.29-.15-1.24-.46-2.35-1.46-.87-.78-1.46-1.74-1.63-2.03-.17-.3-.02-.46.13-.6.13-.13.29-.34.44-.5.15-.17.2-.3.29-.5.1-.2.05-.37-.02-.52-.08-.15-.66-1.6-.9-2.2-.24-.57-.48-.5-.66-.5h-.56c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.87 1.21 3.07.15.2 2.09 3.2 5.06 4.48.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.08 1.73-.7 1.98-1.38.24-.68.24-1.26.17-1.38-.07-.13-.26-.2-.55-.35z"/></svg>
+</a>
+
+<script src="script.js">
+
+</script>
+
+</body>
+</html>
